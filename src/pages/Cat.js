@@ -40,7 +40,10 @@ const consultation = [
 
 const Cat = () => (
   <Page>
-    <Meta url="https://www.svanesdyr.dk/kattetraening" description="Kattetræning og adfærdskonsultation i Midtjylland. Op til 2 timers konsultation hjemme, inkl. 6 mdrs fri opfølgning. Katteadfærdsspecialist Sabrina Svane." />
+    <Meta
+      url="https://www.svanesdyr.dk/kattetraening"
+      description="Kattetræning og adfærdskonsultation i Midtjylland. Op til 2 timers konsultation hjemme, inkl. 6 mdrs fri opfølgning. Katteadfærdsspecialist Sabrina Svane."
+    />
     <Banner text="Kattetræning Midtjylland">
       <BreadCrumps currentPage="Kat" />
     </Banner>
@@ -64,12 +67,21 @@ const Cat = () => (
             tilfredshed. Denne lykkefølelse vil gøre at træningen og samværet med dig bliver din
             kats første prioritet!
           </Text>
+          <Title color="#872f35" text="Svanes Dyr holder midlertidigt lukket for nye kunder!" />
           <Text>
+            Derfor kan jeg desværre ikke tilbyde rådgivning og hjemmebesøg til problemadfærd i
+            øjeblikket. Jeg annoncerer her på siden når jeg har åbent for tilgang igen.
+          </Text>
+          <Text>
+            I stedet vil jeg anbefale at tage kontakt til min dygtige kollega, som har samme
+            belønningsbaseret tilgang som jeg Ayoe Hoff, hos Aint Misbehaving Adfærdsklinik.
+          </Text>
+          {/* <Text>
             Ønsker du mere viden omkring træning af katte og positiv, effektiv hverdagsopdragelse,
             kan du
             <StyledLink to="/kontakt"> bestille en konsultation </StyledLink>
             hos Sabrina Svane.
-          </Text>
+          </Text> */}
           {/* <TitleColor text="Jeg afholder i øjeblikket ferie og kan først tilbyde konsultation igen fra September." /> */}
         </Column>
       </Row>
