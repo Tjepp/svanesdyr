@@ -70,7 +70,6 @@ const Contact = () => (
           <TextList texts={Colleagues} />
           <br />
           <br />
-          {/* <Title color="#872f35" text="Jeg har få ledige tider tilbage i September 2025." /> */}
           {/* <Title
             color="#872f35"
             text="Jeg afholder i øjeblikket ferie og er tilbage på kontoret igen den 31. august!"
