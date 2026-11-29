@@ -35,7 +35,10 @@ import '../components/table/TableCss.css';
 
 const About = () => (
   <Page>
-    <Meta url="https://www.svanesdyr.dk/dyreadfaerdskonsulent" description="Certificeret Dyreadfærdskonsulent (BSc ABT) i Nim nær Horsens. Speciale i stress og aggression hos hunde og katte." />
+    <Meta
+      url="https://www.svanesdyr.dk/dyreadfaerdskonsulent"
+      description="Certificeret Dyreadfærdskonsulent (BSc ABT) i Nim nær Horsens. Speciale i stress og aggression hos hunde og katte."
+    />
     <Banner text="Om Svanes Dyr v/Sabrina Svane">
       <BreadCrumps currentPage="Om mig" />
     </Banner>
@@ -56,7 +59,7 @@ const About = () => (
                 Jeg hedder Sabrina Svane og er certificeret Dyreadfærdskonsulent (BSc ABT) ved
                 Center for Dyreterapi i Hirtshals. Jeg bor i Nim nær Horsens, sammen med min mand
                 Thor, vores dejlige huskat Lily, samt seniorhunden Gary, der er en Welsh Corgi
-                Pembroke og speedy-hunden Zoey der er en Volpino Italiano.
+                Pembroke og de to søstre Zoey og Beany, der begge er af racen Volpino Italiano.
               </Text>
               <Text>
                 Jeg er opvokset på en gård udenfor Horsens by og har hele livet været omgivet af
