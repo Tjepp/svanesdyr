@@ -20,7 +20,6 @@ import '../components/table/TableCss.css';
 
 const Colleagues = [
   'HORSENS: Maja Bruus, Horsens Hundecenter, www.hundecoach.dk',
-  'SILKEBORG: Christine Løwe, Løwe & Hund, www.løweoghund.dk',
   'GIVSKUD: Lone Enghave, Enghave & Hund, www.enghaveoghund.dk',
   'HERNING: Jan Vestergaard, Egely Hunde, www.egelyhunde.dk',
   'ÅRHUS: Camilla Bruhn, Dyrecoach, www.dyrecoach.dk',
@@ -52,7 +51,10 @@ const aggression = [
 
 const Dog = () => (
   <Page>
-    <Meta url="https://www.svanesdyr.dk/hundetraening" description="Hundetræning i Midtjylland nær Horsens. Speciale i hvalpe, stressrelateret adfærd og aggression. Belønningsbaserede metoder, hvalpevisit og hold i Nim." />
+    <Meta
+      url="https://www.svanesdyr.dk/hundetraening"
+      description="Hundetræning i Midtjylland nær Horsens. Speciale i hvalpe, stressrelateret adfærd og aggression. Belønningsbaserede metoder, hvalpevisit og hold i Nim."
+    />
     <Banner text="Hundetræning Midtjylland">
       <BreadCrumps currentPage="Hund" />
     </Banner>
@@ -80,7 +82,7 @@ const Dog = () => (
           </Text>
           <Title text="Jeg specialiserer mig i hvalpe, stressrelateret problemadfærd og aggression - læs meget mere om dette længere nede på siden." />
           <br />
-          <Title
+          {/* <Title
             color="#872f35"
             text="Står du med en anden problemstilling end mit speciale, henviser jeg til mine kollegaer!"
             smallTitle
@@ -89,14 +91,16 @@ const Dog = () => (
             Jeg tilbyder desværre ikke rådgivning og hjemmebesøg til andet end mine specialeområder,
             så står du med hund der har fx alene-hjemme problemer eller lydangst henviser jeg til
             mine dygtige, belønningsbaserede kollegaer:
-          </Text>
-          {/* <Title color="#872f35" text="Svanes Dyr holder midlertidigt lukket for nye kunder!" />
-          <Text>
-            Derfor kan jeg desværre ikke tilbyde rådgivning og hjemmebesøg til problemadfærd i øjeblikket. Jeg annoncerer her på siden når jeg har åbent for tilgang igen.
-          </Text>
-          <Text>
-            I stedet vil jeg anbefale at tage kontakt til en af mine dygtige kollegaer, som har samme belønningsbaseret tilgang som jeg:
           </Text> */}
+          <Title color="#872f35" text="Svanes Dyr holder midlertidigt lukket for nye kunder!" />
+          <Text>
+            Derfor kan jeg desværre ikke tilbyde rådgivning og hjemmebesøg til problemadfærd i
+            øjeblikket. Jeg annoncerer her på siden når jeg har åbent for tilgang igen.
+          </Text>
+          <Text>
+            I stedet vil jeg anbefale at tage kontakt til en af mine dygtige kollegaer, som har
+            samme belønningsbaseret tilgang som jeg:
+          </Text>
           <TextList texts={Colleagues} />
           <Text>
             Læs mere om de problemstillinger jeg kan hjælpe med længere ned på siden, og er du det

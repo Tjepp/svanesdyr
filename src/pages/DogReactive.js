@@ -137,7 +137,7 @@ const DogReactive = () => (
           <br />
 
           <Title text="Holdstart for Reaktiv til Ro kurset" showHorizontalRuler />
-          <TitleColor text="Din investering: 1795 kr." />
+          <TitleColor text="Din investering: 1895 kr." />
           <Text>
             i at kunne nyde jeres daglige gåture, med en hund der er rolig og kontaktbar omkring
             andre.
@@ -146,7 +146,10 @@ const DogReactive = () => (
           <Text italic>Bemærk betaling er bindende og beløb refunderes ikke.</Text>
           <Title text="Kommende hold:" />
           <EasyMeList src="https://ezme.io/x/x1S/dflH" />
-          <Title color="#872f35" text="Næste holdstart efter ovenstående er starten af 2027" />
+          <Title
+            color="#872f35"
+            text="Næste holdstart er 2028, da Svanes Dyr holder midlertidigt lukket resten af 2027"
+          />
           <br />
 
           <Title text="Fortsætte træningen med nye hundekammerater?" showHorizontalRuler />

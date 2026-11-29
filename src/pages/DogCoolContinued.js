@@ -96,7 +96,7 @@ const DogCoolContinued = () => (
           <br />
 
           <Title text="Holdstart for Fortsat Helt-Cool" showHorizontalRuler />
-          <TitleColor text="Din investering: 1195 kr." />
+          <TitleColor text="Din investering: 1295 kr." />
           <Text>
             i at kunne nyde jeres daglige gåture, med en hund der kan finde ro og holde kontakt,
             selv nær andre hunde.
@@ -106,7 +106,11 @@ const DogCoolContinued = () => (
           <Title text="Kommende hold:" />
           <EasyMeList src="https://ezme.io/x/x1S/LXeP" />
           <br />
-          <Title color="#872f35" text="Næste holdstart oprettes på efterspørgsel." />
+          <Title
+            color="#872f35"
+            text="Næste holdstart er 2028, da Svanes Dyr holder midlertidigt lukket resten af 2027"
+          />
+          {/* <Title color="#872f35" text="Næste holdstart oprettes på efterspørgsel." /> */}
           {/* <Title text="Ønsker du en plads? Så smid mig en mail og få fortrinsret til tilmelding:" /> */}
           <Text>
             Vil du skrives op til næste opstart, så smid mig en besked om dit holdønske her:

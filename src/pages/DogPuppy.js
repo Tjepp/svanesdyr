@@ -149,7 +149,7 @@ const DogPuppy = () => {
             <br />
             <Title
               color="#872f35"
-              text="Næste holdstart efter ovenstående er 2028, da Svanes Dyr holder midlertidigt lukket resten af 2027"
+              text="Næste holdstart er 2028, da Svanes Dyr holder midlertidigt lukket resten af 2027"
             />
             {/* <Title text="Ønsker du en plads? Så smid mig en mail og få fortrinsret til tilmelding:" /> */}
             <Text>
