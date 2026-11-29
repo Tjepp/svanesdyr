@@ -39,28 +39,27 @@ const DogCourse = () => (
           <Text>
             <b>Små hold med tid til dig og din hund</b>
             <br />
-            Jeg afholder intime hold med <b>max 5 hunde</b> på alle standardhold, og max 4 hunde på
+            Jeg afholder intime hold med <b>max 5 hunde</b> på alle hvalpehold, og max 4 hunde på
             Reaktiv til Ro og Helt-Cool kurset, da jeg værdsætter tid til en individuel snak med dig
             omkring samarbejdet og træningen med din hund. Målet er, at uanset niveau og alder så
             skal alle deltagere have udbytte af timen. Træningen er familievenlig, så tag gerne børn
             og den bedre halvdel med til en hyggelig time.
           </Text>
-          <Text>
+          {/* <Text>
             Socialiseringsholdet differentierer sig fra det normale holdsetup, da vi grundet holdets
             formål er op til 6 hunde på holdet.
-          </Text>
+          </Text> */}
           <Text>
             <b>Vi ses én gang om ugen</b>
             <br />
-            Alle hold afholdes som hovedregel over 6 mødegange, hvor vi mødes til træning i{' '}
+            Alle hold afholdes over 5-6 mødegange, hvor vi mødes til træning i{' '}
             <b>45-50 min. per mødegang</b>.<br />
-            Hvalpeholdet har en ekstra lektion til gåtur i Bygholm Park, udover de 6 lektioner på
-            banen. Specialkurserne Reaktiv til Ro og Helt-Cool har privat sparring inkluderet og har
-            derfor også en ekstra mødegang inkluderet.
+            Specialkurserne Reaktiv til Ro og Helt-Cool har privat sparring inkluderet og har derfor
+            også en ekstra mødegang inkluderet.
           </Text>
           <Text>
-            Socialiseringsholdet og miljøholdet afholdes over 4 mødegange og varer 60 min. pr.
-            lektion, grundet holdenes formål.
+            Miljøholdet afholdes over 4 mødegange og varer 60 min. pr. lektion, grundet holdets
+            formål.
           </Text>
           <Text>
             Der tilsendes link til et online bibliotek, hvor du kan downloade skriftlige guides på
