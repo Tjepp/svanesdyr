@@ -21,13 +21,13 @@ import '../components/table/TableCss.css';
 // const SvanesDyrLocation = { lat: 55.980569, lng: 9.613036 };
 // const SvanesDyrTrainingCourseLocation = { lat: 55.890248, lng: 9.813864 };
 
-// const Colleagues = [
-//   'HORSENS: Maja Bruus, Horsens Hundecenter, www.hundecoach.dk',
-//   'GIVSKUD: Lone Enghave, Enghave & Hund, www.enghaveoghund.dk',
-//   'HERNING: Jan Vestergaard, Egely Hunde, www.egelyhunde.dk',
-//   'ÅRHUS: Camilla Bruhn, Dyrecoach, www.dyrecoach.dk',
-//   'KATTE: Ayoe Hoff, Aint MisBehaving Adfærdsklinik, www.misbehaving.dk',
-// ];
+const Colleagues = [
+  'HORSENS: Maja Bruus, Horsens Hundecenter, www.hundecoach.dk',
+  'GIVSKUD: Lone Enghave, Enghave & Hund, www.enghaveoghund.dk',
+  'HERNING: Jan Vestergaard, Egely Hunde, www.egelyhunde.dk',
+  'ÅRHUS: Camilla Bruhn, Dyrecoach, www.dyrecoach.dk',
+  'KATTE: Ayoe Hoff, Aint MisBehaving Adfærdsklinik, www.misbehaving.dk',
+];
 
 const Contact = () => (
   <Page>
@@ -58,7 +58,7 @@ const Contact = () => (
             Jeg besvarer opkald når det er muligt. I weekenden er telefonen lukket.
           </Text>
           <br />
-          {/* <Title color="#872f35" text="Svanes Dyr holder midlertidigt lukket for nye kunder!" />
+          <Title color="#872f35" text="Svanes Dyr holder midlertidigt lukket for nye kunder!" />
           <Text>
             Derfor kan jeg desværre ikke tilbyde rådgivning og hjemmebesøg til problemadfærd i
             øjeblikket. Jeg annoncerer her på siden når jeg har åbent for tilgang igen.
@@ -67,7 +67,7 @@ const Contact = () => (
             I stedet vil jeg anbefale at tage kontakt til en af mine dygtige kollegaer, som har
             samme belønningsbaseret tilgang som jeg:
           </Text>
-          <TextList texts={Colleagues} /> */}
+          <TextList texts={Colleagues} />
           <br />
           <br />
           {/* <Title
